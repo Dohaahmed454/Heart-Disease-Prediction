@@ -1,0 +1,24 @@
+Model: Logistic Regression
+Accuracy: 0.6557
+Precision: 0.3764
+Recall: 0.3810
+F1-score: 0.3768
+----------------------------------------
+Model: Decision Tree
+Accuracy: 0.5574
+Precision: 0.2702
+Recall: 0.2874
+F1-score: 0.2777
+----------------------------------------
+Model: Random Forest
+Accuracy: 0.5738
+Precision: 0.2628
+Recall: 0.2797
+F1-score: 0.2678
+----------------------------------------
+Model: SVM
+Accuracy: 0.5410
+Precision: 0.1724
+Recall: 0.2121
+F1-score: 0.1897
+----------------------------------------
